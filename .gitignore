@@ -1,0 +1,15 @@
+.deps/
+.venv/
+__pycache__/
+.pytest_cache/
+build/
+dist/
+*.pyc
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+.venv*/

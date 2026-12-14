@@ -1,0 +1,11 @@
+**
+!requirements.txt
+!app.py
+!catalog.py
+!imports.py
+!rates.py
+!run.py
+!templates/
+!templates/**
+!static/
+!static/**
